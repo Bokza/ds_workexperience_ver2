@@ -445,7 +445,7 @@ function CareerHistory() {
 
               <ProjectCard
                 num={4}
-                title="DQN 기반 HVAC 자동 제어 시스템"
+                title="DQN 기반 HVAC 자동 제어 시스템 (DQN-based HVAC Control)"
                 period="2025.12 ~ 2026.06"
                 role="강화학습 시스템 설계 및 운영 자동화"
                 contribution="100%"
