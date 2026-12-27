@@ -437,7 +437,7 @@ function CareerHistory() {
                 ]}
                 achievements={[
                   { text: 'Hampel·IQR 동시 탐지 조건 적용으로 오탐지 30~40% 감소', highlight: true },
-                  { text: '8,896개 이상 센서 실시간 병렬 처리 환경 구축' },
+                  { text: '센서 8,896개 감시 환경 구축' },
                   { text: '장비 고장 조기 탐지 체계 운영' },
                 ]}
                 techStack="Hampel filter, Pandas, SciPy, BentoML, Airflow"
@@ -464,7 +464,7 @@ function CareerHistory() {
                   { text: 'PostgreSQL 기반 학습 데이터 운영 구조 설계' },
                 ]}
                 achievements={[
-                  { text: '실외기 전력 사용량 14.9% 절감 (57.8 → 49.1 kWh/일)', highlight: true },
+                  { text: '실외기 전력 사용량 15.1% 절감 (57.8 → 49.1 kWh/일)', highlight: true },
                   { text: '유사 외기온도 기준 비교군 검증 수행' },
                   { text: 'HVAC 실내기 15대 자동 제어 운영 적용' },
                 ]}
