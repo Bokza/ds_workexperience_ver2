@@ -553,19 +553,19 @@ function CareerHistory() {
                 overview="비개발자가 자연어만으로 건물 에너지 데이터를 조회·분석할 수 있는 멀티턴 대화형 에이전트 개발"
                 tasks={[
                   { text: 'LangGraph 기반 SQL Agent 아키텍처 설계' },
-                  { text: '이전 질의 맥락 유지 및 축약 발화 처리 로직 구현' },
-                  { text: 'SQL Injection 방지 및 스키마 격리 기반 보안 구조 설계' },
-                  { text: 'SQL Toolkit, 예측 API, 웹검색 기반 Tool Calling 구조 구현' },
-                  { text: 'SQL + API + 웹검색 하이브리드 질의 처리 파이프라인 설계' },
+                  { text: '"6월도"처럼 줄여 말해도 앞 질문을 이어 이해하는 대화 흐름 구현' },
+                  { text: '조회·예측·웹 검색 도구 3종을 질문에 맞게 고르는 Tool Calling 구현' },
+                  { text: 'SELECT만 허용하고 테이블 7개, 쿼리 60초로 제한해 운영 DB 보호' },
+                  { text: '데이터를 분석하고 절감 방법을 찾아 주는 솔루션 요약 에이전트 개발' },
                   { text: 'FastAPI 기반 세션 관리 및 REST API 개발' },
-                  { text: 'Prompt Engineering 기반 SQL 정확도 및 안정성 개선' },
+                  { text: 'LangSmith로 모은 오류 사례로 프롬프트 개선' },
                 ]}
                 achievements={[
-                  { text: 'SQL 없이 복잡한 집계·비교 분석 가능한 환경 구축', highlight: true },
-                  { text: '비개발자 대상 데이터 접근성 향상' },
-                  { text: '운영 중 오류 사례 개선을 통한 안정성 강화' },
+                  { text: '비개발자가 SQL 없이 집계·비교 분석', highlight: true },
+                  { text: 'SQL과 표를 함께 보여 줘 사용자가 답을 검증' },
+                  { text: '운영 중 오류 사례를 반영해 안정성 강화' },
                 ]}
-                techStack="LangGraph, LangChain, LangSmith, GPT-4o"
+                techStack="LangGraph, LangChain, LangSmith, GPT-4o, FastAPI"
               />
             </div>
           </li>
