@@ -506,7 +506,7 @@ function CareerHistory() {
                 contribution="70%"
                 overview="건물 에너지 데이터를 기반으로 재실 여부 및 재실 밀도를 추론하여 HVAC·조명 자동제어에 활용한 ML 서비스 개발"
                 tasks={[
-                  { text: '전열은 HMM, 전등은 KMeans + 대기전력 기준값으로 나눈 재실 추론 알고리즘 설계' },
+                  { text: '전열은 HMM, 전등은 KMeans + 대기전력 기준값으로 나눠 재실 추론' },
                   { text: 'Gaussian Smoothing 기반 재실 패턴 안정화 로직 구현' },
                   { text: '이상치 제거, 공휴일 제외, 대기전력 감지를 포함한 전처리 파이프라인 구축' },
                   { text: '최근 2주 새벽 3시 전력의 99분위수로 대기전력 기준 자동 계산' },
