@@ -499,17 +499,17 @@ function CareerHistory() {
                 contribution="70%"
                 overview="에너지 및 IAQ 센서 데이터를 정기적으로 분석하여 장비 이상·통신 오류·비정상 패턴을 탐지하는 시스템 개발"
                 tasks={[
-                  { text: 'Hampel·IQR 기반 에너지 이상 탐지 앙상블 설계' },
-                  { text: 'Sequence Detector 기반 센서 정지 탐지 로직 구현' },
-                  { text: 'Negative Diff 기반 데이터 오류 탐지 로직 구현' },
-                  { text: '센서 유형 및 패턴 기반 동적 임계치 자동 조정 로직 설계' },
-                  { text: '7단계 전처리 파이프라인 구축' },
-                  { text: 'BentoML 기반 추론 API 개발' },
+                  { text: '두 기법이 모두 이상일 때만 알리는 Hampel·IQR 앙상블 설계' },
+                  { text: '같은 값이 24시간 이어지면 멈춘 센서로 보는 탐지 구현' },
+                  { text: '누적값이 줄어들면 데이터 오류로 보는 탐지 구현' },
+                  { text: '센서 유형에 따라 탐지 창을 1시간과 3시간으로 구분' },
+                  { text: '시간대 정리부터 보간까지 7단계 전처리 파이프라인 구축' },
+                  { text: '요청을 8개까지 동시에 처리하는 BentoML 추론 API 개발' },
                 ]}
                 achievements={[
-                  { text: 'Hampel·IQR 동시 탐지 조건 적용으로 오탐지 30~40% 감소', highlight: true },
+                  { text: '단일 규칙 대비 오탐지 30~40% 감소', highlight: true },
                   { text: '센서 8,896개 감시 환경 구축' },
-                  { text: '장비 고장 조기 탐지 체계 운영' },
+                  { text: '급변, 멈춘 센서, 누적값 오류 3종을 자동 기록해 장비 고장 조기 탐지' },
                 ]}
                 techStack="Hampel filter, Pandas, SciPy, BentoML"
               />
