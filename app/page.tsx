@@ -493,13 +493,45 @@ function CareerHistory() {
 
           <li className="relative">
             <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
+            <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2023.05 ~ 2024.06</p>
+            <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">라임솔루션</h3>
+            <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Analyst</p>
+
+            <div className="mt-6 space-y-5">
+              <ProjectCard
+                num={6}
+                title="저수지 수위 예측 서비스"
+                period="2023.07 ~ 2024.01"
+                role="데이터 분석 및 예측 API 개발"
+                contribution="40%"
+                overview="12시간 뒤 저수지 수위를 예측해 주민 대피와 수문 조작 판단을 돕는 공공 서비스 개발"
+                tasks={[
+                  { text: '상관 분석으로 강우와 수위 사이 1~2시간 지연 발견' },
+                  { text: '지연을 반영한 시계열 Lag 피처 설계' },
+                  { text: 'Hampel Filter와 선형 보간 기반 전처리 파이프라인 구축' },
+                  { text: 'AutoML과 DLinear 두 모델로 예측 구조 설계' },
+                  { text: 'FastAPI 기반 실시간 예측 API 개발' },
+                  { text: 'JavaScript로 대시보드 화면 일부 개발' },
+                ]}
+                achievements={[
+                  { text: '12시간 앞선 수위 예측', highlight: true },
+                  { text: '주민 대피 가능 시간 확보에 기여' },
+                  { text: '수문 조작 의사결정 자동화 기반 마련' },
+                ]}
+                techStack="Python, AutoML, DLinear, FastAPI"
+              />
+            </div>
+          </li>
+
+          <li className="relative">
+            <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
             <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2026.11 ~ 현재</p>
             <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">팬오션</h3>
             <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Scientist</p>
 
             <div className="mt-6 space-y-5">
               <ProjectCard
-                num={6}
+                num={7}
                 title="사내 자료 찾기 RAG 챗봇"
                 period="2026.11 ~ 현재"
                 role="기획·설계부터 서버 운영까지"
@@ -521,7 +553,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={7}
+                num={8}
                 title="선박 위치 데이터 레이크"
                 period="2026.12 ~ 현재"
                 role="조사·설계부터 자동화·검증까지"
@@ -542,7 +574,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={8}
+                num={9}
                 title="공선 현황 대시보드"
                 period="2026.12 ~ 현재"
                 role="기획부터 화면·검증까지"
@@ -559,38 +591,6 @@ function CareerHistory() {
                   { text: '사내 서버에서 운영 중' },
                 ]}
                 techStack="JavaScript, Canvas, Plotly, Athena, Python"
-              />
-            </div>
-          </li>
-
-          <li className="relative">
-            <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
-            <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2023.05 ~ 2024.06</p>
-            <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">라임솔루션</h3>
-            <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Analyst</p>
-
-            <div className="mt-6 space-y-5">
-              <ProjectCard
-                num={9}
-                title="저수지 수위 예측 서비스"
-                period="2023.07 ~ 2024.01"
-                role="데이터 분석 및 예측 API 개발"
-                contribution="40%"
-                overview="12시간 뒤 저수지 수위를 예측해 주민 대피와 수문 조작 판단을 돕는 공공 서비스 개발"
-                tasks={[
-                  { text: '상관 분석으로 강우와 수위 사이 1~2시간 지연 발견' },
-                  { text: '지연을 반영한 시계열 Lag 피처 설계' },
-                  { text: 'Hampel Filter와 선형 보간 기반 전처리 파이프라인 구축' },
-                  { text: 'AutoML과 DLinear 두 모델로 예측 구조 설계' },
-                  { text: 'FastAPI 기반 실시간 예측 API 개발' },
-                  { text: 'JavaScript로 대시보드 화면 일부 개발' },
-                ]}
-                achievements={[
-                  { text: '12시간 앞선 수위 예측', highlight: true },
-                  { text: '주민 대피 가능 시간 확보에 기여' },
-                  { text: '수문 조작 의사결정 자동화 기반 마련' },
-                ]}
-                techStack="Python, AutoML, DLinear, FastAPI"
               />
             </div>
           </li>
