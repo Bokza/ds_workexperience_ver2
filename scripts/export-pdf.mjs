@@ -3,7 +3,8 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const OUTPUT = path.resolve(__dirname, "../이재복_경력기술서.pdf");
+// 사이트의 PDF 받기 단추가 내려주는 파일
+const OUTPUT = path.resolve(__dirname, "../public/jaebok-lee-career.pdf");
 const URL = "http://localhost:3000";
 
 const browser = await puppeteer.launch({ headless: true });

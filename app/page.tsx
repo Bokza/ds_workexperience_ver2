@@ -201,6 +201,14 @@ function Hero() {
             >
               j_be_@naver.com
             </a>
+            {/* 만들어 둔 PDF를 받는다. 글을 고치면 npm run pdf로 다시 뽑는다 */}
+            <a
+              href="/jaebok-lee-career.pdf"
+              download="이재복_경력기술서.pdf"
+              className="rounded-full border border-slate-200 px-4 py-1.5 text-sm font-medium text-slate-700 transition hover:border-accent-300 hover:text-accent-700 print:hidden dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent-600 dark:hover:text-accent-400"
+            >
+              PDF 받기
+            </a>
           </div>
         </div>
       </div>
