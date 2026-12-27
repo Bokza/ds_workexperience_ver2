@@ -445,78 +445,6 @@ function CareerHistory() {
             <div className="mt-6 space-y-5">
               <ProjectCard
                 num={4}
-                title="건물 에너지 사용량 예측 서비스"
-                period="2025.01 ~ 2025.07"
-                role="예측 모델 설계 및 MLOps 구축"
-                contribution="70%"
-                overview="15분 단위 에너지 데이터를 기반으로 전력 수요 및 낭비 에너지를 예측하는 ML 서비스 개발"
-                tasks={[
-                  { text: '사용량 예측 모델과 낭비량 예측 모델 분리 설계' },
-                  { text: '권장 사용량 지표 정의 및 산출 로직 설계' },
-                  { text: '딥러닝 모델 SegRNN을 1차 배포한 뒤 정확도와 재학습 비용을 따져 건물별 XGBoost로 전환' },
-                  { text: '시간·월 Sin/Cos 주기 인코딩과 요일·공휴일 피처 설계' },
-                  { text: 'Optuna와 시계열 교차검증으로 건물별 하이퍼파라미터 자동 튜닝' },
-                  { text: 'MLflow에 저장한 건물별 최적 설정으로 매일 재학습하는 구조 설계' },
-                  { text: 'BentoML 기반 학습·예측·튜닝 API 개발' },
-                ]}
-                achievements={[
-                  { text: '에너지 사용량 예측 모델 R² 0.93 달성', highlight: true },
-                  { text: '낭비량 예측 모델 MAPE 8.9% 달성', highlight: true },
-                  { text: '11개 건물 프로덕션 운영 적용' },
-                  { text: '15분 단위로 하루 96구간 예측' },
-                ]}
-                techStack="XGBoost, Optuna, BentoML, MLflow, Grafana"
-              />
-
-              <ProjectCard
-                num={5}
-                title="건물 재실 예측 서비스"
-                period="2024.11 ~ 2025.04"
-                role="ML 모델 설계 및 API 개발"
-                contribution="70%"
-                overview="건물 에너지 데이터를 기반으로 재실 여부 및 재실 밀도를 추론하여 HVAC·조명 자동제어에 활용한 ML 서비스 개발"
-                tasks={[
-                  { text: '전열은 HMM, 전등은 KMeans + 대기전력 기준값으로 나눈 재실 추론 알고리즘 설계' },
-                  { text: 'Gaussian Smoothing 기반 재실 패턴 안정화 로직 구현' },
-                  { text: '이상치 제거, 공휴일 제외, 대기전력 감지를 포함한 전처리 파이프라인 구축' },
-                  { text: '최근 2주 새벽 3시 전력의 99분위수로 대기전력 기준 자동 계산' },
-                  { text: 'BentoML 기반 실시간 추론 API와 기간 단위 Backfill API 개발' },
-                  { text: 'Grafana·Prometheus 기반 실시간 모니터링 환경 구축' },
-                  { text: '재실 강도를 0~100으로 나타내는 밀집도 지표 설계' },
-                ]}
-                achievements={[
-                  { text: '10개 건물 프로덕션 배포 및 운영' },
-                  { text: 'HVAC·조명 자동제어에 연결해 비재실 구간 에너지 낭비 감소', highlight: true },
-                  { text: '15분마다 재실 판단, API 응답 3~5초' },
-                ]}
-                techStack="HMM, KMeans, BentoML, Grafana"
-              />
-
-              <ProjectCard
-                num={6}
-                title="건물 에너지·IAQ 이상 탐지 서비스"
-                period="2025.02 ~ 2025.03"
-                role="이상 탐지 알고리즘 및 API 개발"
-                contribution="70%"
-                overview="에너지 및 IAQ 센서 데이터를 정기적으로 분석하여 장비 이상·통신 오류·비정상 패턴을 탐지하는 시스템 개발"
-                tasks={[
-                  { text: '두 기법이 모두 이상일 때만 알리는 Hampel·IQR 앙상블 설계' },
-                  { text: '같은 값이 24시간 이어지면 멈춘 센서로 보는 탐지 구현' },
-                  { text: '누적값이 줄어들면 데이터 오류로 보는 탐지 구현' },
-                  { text: '센서 유형에 따라 탐지 창을 1시간과 3시간으로 구분' },
-                  { text: '시간대 정리부터 보간까지 7단계 전처리 파이프라인 구축' },
-                  { text: '요청을 8개까지 동시에 처리하는 BentoML 추론 API 개발' },
-                ]}
-                achievements={[
-                  { text: '단일 규칙 대비 오탐지 30~40% 감소', highlight: true },
-                  { text: '센서 8,896개 감시 환경 구축' },
-                  { text: '급변, 멈춘 센서, 누적값 오류 3종을 자동 기록해 장비 고장 조기 탐지' },
-                ]}
-                techStack="Hampel filter, Pandas, SciPy, BentoML"
-              />
-
-              <ProjectCard
-                num={7}
                 title="DQN 기반 HVAC 자동 제어 시스템"
                 period="2025.12 ~ 2026.06"
                 role="강화학습 시스템 설계 및 운영 자동화"
@@ -543,6 +471,78 @@ function CareerHistory() {
                   { text: '실내기 15대 자동 제어 운영' },
                 ]}
                 techStack="PyTorch, RL(DQN), BentoML, MLflow, Airflow"
+              />
+
+              <ProjectCard
+                num={5}
+                title="건물 에너지 사용량 예측 서비스"
+                period="2025.01 ~ 2025.07"
+                role="예측 모델 설계 및 MLOps 구축"
+                contribution="70%"
+                overview="15분 단위 에너지 데이터를 기반으로 전력 수요 및 낭비 에너지를 예측하는 ML 서비스 개발"
+                tasks={[
+                  { text: '사용량 예측 모델과 낭비량 예측 모델 분리 설계' },
+                  { text: '권장 사용량 지표 정의 및 산출 로직 설계' },
+                  { text: '딥러닝 모델 SegRNN을 1차 배포한 뒤 정확도와 재학습 비용을 따져 건물별 XGBoost로 전환' },
+                  { text: '시간·월 Sin/Cos 주기 인코딩과 요일·공휴일 피처 설계' },
+                  { text: 'Optuna와 시계열 교차검증으로 건물별 하이퍼파라미터 자동 튜닝' },
+                  { text: 'MLflow에 저장한 건물별 최적 설정으로 매일 재학습하는 구조 설계' },
+                  { text: 'BentoML 기반 학습·예측·튜닝 API 개발' },
+                ]}
+                achievements={[
+                  { text: '에너지 사용량 예측 모델 R² 0.93 달성', highlight: true },
+                  { text: '낭비량 예측 모델 MAPE 8.9% 달성', highlight: true },
+                  { text: '11개 건물 프로덕션 운영 적용' },
+                  { text: '15분 단위로 하루 96구간 예측' },
+                ]}
+                techStack="XGBoost, Optuna, BentoML, MLflow, Grafana"
+              />
+
+              <ProjectCard
+                num={6}
+                title="건물 재실 예측 서비스"
+                period="2024.11 ~ 2025.04"
+                role="ML 모델 설계 및 API 개발"
+                contribution="70%"
+                overview="건물 에너지 데이터를 기반으로 재실 여부 및 재실 밀도를 추론하여 HVAC·조명 자동제어에 활용한 ML 서비스 개발"
+                tasks={[
+                  { text: '전열은 HMM, 전등은 KMeans + 대기전력 기준값으로 나눈 재실 추론 알고리즘 설계' },
+                  { text: 'Gaussian Smoothing 기반 재실 패턴 안정화 로직 구현' },
+                  { text: '이상치 제거, 공휴일 제외, 대기전력 감지를 포함한 전처리 파이프라인 구축' },
+                  { text: '최근 2주 새벽 3시 전력의 99분위수로 대기전력 기준 자동 계산' },
+                  { text: 'BentoML 기반 실시간 추론 API와 기간 단위 Backfill API 개발' },
+                  { text: 'Grafana·Prometheus 기반 실시간 모니터링 환경 구축' },
+                  { text: '재실 강도를 0~100으로 나타내는 밀집도 지표 설계' },
+                ]}
+                achievements={[
+                  { text: '10개 건물 프로덕션 배포 및 운영' },
+                  { text: 'HVAC·조명 자동제어에 연결해 비재실 구간 에너지 낭비 감소', highlight: true },
+                  { text: '15분마다 재실 판단, API 응답 3~5초' },
+                ]}
+                techStack="HMM, KMeans, BentoML, Grafana"
+              />
+
+              <ProjectCard
+                num={7}
+                title="건물 에너지·IAQ 이상 탐지 서비스"
+                period="2025.02 ~ 2025.03"
+                role="이상 탐지 알고리즘 및 API 개발"
+                contribution="70%"
+                overview="에너지 및 IAQ 센서 데이터를 정기적으로 분석하여 장비 이상·통신 오류·비정상 패턴을 탐지하는 시스템 개발"
+                tasks={[
+                  { text: '두 기법이 모두 이상일 때만 알리는 Hampel·IQR 앙상블 설계' },
+                  { text: '같은 값이 24시간 이어지면 멈춘 센서로 보는 탐지 구현' },
+                  { text: '누적값이 줄어들면 데이터 오류로 보는 탐지 구현' },
+                  { text: '센서 유형에 따라 탐지 창을 1시간과 3시간으로 구분' },
+                  { text: '시간대 정리부터 보간까지 7단계 전처리 파이프라인 구축' },
+                  { text: '요청을 8개까지 동시에 처리하는 BentoML 추론 API 개발' },
+                ]}
+                achievements={[
+                  { text: '단일 규칙 대비 오탐지 30~40% 감소', highlight: true },
+                  { text: '센서 8,896개 감시 환경 구축' },
+                  { text: '급변, 멈춘 센서, 누적값 오류 3종을 자동 기록해 장비 고장 조기 탐지' },
+                ]}
+                techStack="Hampel filter, Pandas, SciPy, BentoML"
               />
 
               <ProjectCard
