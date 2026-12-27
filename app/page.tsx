@@ -169,11 +169,6 @@ function Header() {
 }
 
 function Hero() {
-  const contactLinks = [
-    { label: '포트폴리오', href: 'https://ds-portfolio-v2.vercel.app/' },
-    { label: '이력서', href: 'https://ds-resume-ver2.vercel.app/' },
-  ]
-
   return (
     <section id="top" className="scroll-mt-20 px-5 pt-14 pb-10 sm:px-8 sm:pt-20">
       <div className="mx-auto flex max-w-5xl flex-col items-start gap-10 sm:flex-row sm:items-center sm:gap-14">
@@ -206,17 +201,6 @@ function Hero() {
             >
               j_be_@naver.com
             </a>
-            {contactLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                target="_blank"
-                rel="noreferrer"
-                className="rounded-full border border-slate-200 px-4 py-1.5 text-sm font-medium text-slate-700 transition hover:border-accent-300 hover:text-accent-700 dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent-600 dark:hover:text-accent-400"
-              >
-                {link.label} ↗
-              </a>
-            ))}
           </div>
         </div>
       </div>
