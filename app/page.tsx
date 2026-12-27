@@ -519,24 +519,26 @@ function CareerHistory() {
                 period="2025.12 ~ 2026.06"
                 role="강화학습 시스템 설계 및 운영 자동화"
                 contribution="100%"
-                overview="심층 강화학습(DQN) 기반 HVAC 설정온도 자동 제어 시스템 개발"
+                overview="DQN 강화학습으로 실내기 설정온도를 15분마다 자동 조정하는 제어 시스템 개발"
                 tasks={[
                   { text: 'HVAC 제어용 강화학습 환경 설계' },
-                  { text: '상태(State): 실내온도, 설정온도, 외기온도', sub: true },
-                  { text: '행동(Action): ±2°C 범위 5단계 제어', sub: true },
-                  { text: '보상(Reward): 쾌적도 기반 가우시안 함수 및 설정 변경 패널티 적용', sub: true },
-                  { text: 'Q Network / Target Network 기반 DQN 모델 구현' },
-                  { text: 'Replay Buffer 기반 학습 구조 설계' },
+                  { text: '상태: 적정 온도와의 차이, 설정온도, 외기온도', sub: true },
+                  { text: '행동: 설정온도 −2~+2°C 5단계', sub: true },
+                  { text: '보상 1: 적정 온도에 가까울수록 높은 가우시안 점수', sub: true },
+                  { text: '보상 2: 이전보다 적정 온도에 가까워진 개선량 점수', sub: true },
+                  { text: '패널티: 사람이 바꾼 폭만큼 감점', sub: true },
+                  { text: '사람이 설정을 바꾸면 45분 동안 제어와 학습을 멈추는 로직 구현' },
+                  { text: 'Target Network, Replay Buffer, Action Masking을 적용한 DQN 구현' },
                   { text: '시뮬레이션 사전 학습 후 15분 주기 Online Learning 파이프라인 구축' },
                   { text: '외기온도 기반 냉난방 모드 자동 전환 로직 설계' },
-                  { text: '쾌적 범위 이탈 시 강제 Override 로직 구현' },
-                  { text: 'Apache Airflow 기반 학습·추론 자동화 구축' },
+                  { text: '쾌적 범위를 벗어나면 강제로 켜고 끄는 안전장치 구현' },
+                  { text: 'Airflow 기반 학습·제어 자동화 구축' },
                   { text: 'PostgreSQL 기반 학습 데이터 운영 구조 설계' },
                 ]}
                 achievements={[
                   { text: '실외기 전력 사용량 15.1% 절감 (57.8 → 49.1 kWh/일)', highlight: true },
-                  { text: '유사 외기온도 기준 비교군 검증 수행' },
-                  { text: 'HVAC 실내기 15대 자동 제어 운영 적용' },
+                  { text: '외기온도가 비슷한 날끼리 비교해 절감 효과 검증' },
+                  { text: '실내기 15대 자동 제어 운영' },
                 ]}
                 techStack="PyTorch, RL(DQN), BentoML, MLflow, Airflow"
               />
