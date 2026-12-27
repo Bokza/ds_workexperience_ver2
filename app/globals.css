@@ -17,7 +17,10 @@
   --color-accent-900: #312e81;
 }
 
+/* 노트북 폭 1512까지는 그대로, 큰 모니터로 갈수록 커져 폭 2560에서 120%가 된다.
+   크기가 모두 rem이라 배치와 줄바꿈은 그대로 두고 전체가 함께 커진다 */
 html {
+  font-size: clamp(100%, 71.1% + 0.3056vw, 120%);
   scroll-behavior: smooth;
   scroll-padding-top: 4.5rem;
 }
@@ -44,6 +47,7 @@ body {
   }
 
   html {
+    font-size: 100%;
     color-scheme: light;
   }
 
@@ -87,5 +91,41 @@ body {
 
   #work-experience .space-y-5 {
     margin-top: 1rem;
+  }
+
+  /* 첫 카드가 1쪽에 들어가게 첫 화면 여백을 줄이고, 업무는 두 단으로, 성과도 두 단으로 놓는다 */
+  #top {
+    padding-block: 0 0.5rem;
+  }
+
+  #technical-overview {
+    padding-block: 1rem;
+  }
+
+  #technical-overview .rounded-2xl {
+    padding: 1rem 1.5rem;
+  }
+
+  #work-experience {
+    padding-top: 1rem;
+  }
+
+  #work-experience ol > li:first-child .space-y-5 > :first-child > .grid {
+    display: block;
+  }
+
+  #work-experience ol > li:first-child .space-y-5 > :first-child > .grid > :first-child ul {
+    columns: 2;
+    column-gap: 2rem;
+  }
+
+  #work-experience ol > li:first-child .space-y-5 > :first-child > .grid > :last-child {
+    margin-top: 0.75rem;
+  }
+
+  #work-experience ol > li:first-child .space-y-5 > :first-child > .grid > :last-child ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.375rem 2rem;
   }
 }

@@ -35,7 +35,7 @@ function ThemeToggle() {
       className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-slate-600 transition hover:border-accent-300 hover:text-accent-600 dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent-600 dark:hover:text-accent-400"
     >
       {isDark ? (
-        <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[18px] w-[18px]">
+        <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[1.125rem] w-[1.125rem]">
           <circle cx="12" cy="12" r="4.2" />
           <path
             strokeLinecap="round"
@@ -43,7 +43,7 @@ function ThemeToggle() {
           />
         </svg>
       ) : (
-        <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[18px] w-[18px]">
+        <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[1.125rem] w-[1.125rem]">
           <path strokeLinecap="round" strokeLinejoin="round" d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z" />
         </svg>
       )}
@@ -132,7 +132,7 @@ function Header() {
             aria-expanded={menuOpen}
             className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200 text-slate-600 dark:border-slate-700 dark:text-slate-300 md:hidden"
           >
-            <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[18px] w-[18px]">
+            <svg viewBox="0 0 24 24" fill="none" strokeWidth={1.7} stroke="currentColor" className="h-[1.125rem] w-[1.125rem]">
               {menuOpen ? (
                 <path strokeLinecap="round" d="M6 6l12 12M18 6L6 18" />
               ) : (
@@ -210,10 +210,10 @@ function Hero() {
 
 function TechSummary() {
   const items = [
-    'RAG 챗봇과 LLM Agent 설계·개발 및 운영 경험',
     '시계열 예측, 이상 탐지, 강화학습 모델 개발 및 운영 경험',
     'BentoML, Airflow, MLflow 기반 MLOps 및 운영 자동화 구축 경험',
     '실시간 추론 API 및 모니터링 환경 구축 경험',
+    'RAG 챗봇과 LLM Agent 설계·개발 및 운영 경험',
     '건물 에너지, 해운, 저수지 등 여러 도메인의 서비스 개발 경험',
     'AWS 기반 데이터 레이크 구축 및 ML 서비스 운영 경험',
   ]
@@ -349,86 +349,14 @@ function CareerHistory() {
 
         <ol className="relative space-y-14 border-l border-slate-200 pl-8 dark:border-slate-800">
           <li className="relative">
-            <span className="absolute -left-[calc(2rem+5px)] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
-            <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2026.11 ~ 현재</p>
-            <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">팬오션</h3>
-            <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Scientist</p>
-
-            <div className="mt-6 space-y-5">
-              <ProjectCard
-                num={1}
-                title="사내 자료 찾기 RAG 챗봇"
-                period="2026.11 ~ 현재"
-                role="기획·설계부터 서버 운영까지"
-                contribution="100%"
-                overview="사내 게시판과 사규의 글·첨부를 찾아 출처와 함께 답하는 챗봇 개발 및 운영"
-                tasks={[
-                  { text: 'API 없는 그룹웨어의 글 2,787건과 첨부 4,383개 수집, Airflow로 매주 갱신' },
-                  { text: 'pgvector 의미 검색과 pg_trgm 단어 검색을 RRF로 합친 하이브리드 검색 구현' },
-                  { text: '도구 5개를 쓰는 에이전트 루프를 프레임워크 없이 직접 구현' },
-                  { text: '서버가 확인한 출처 링크만 답변에 붙이는 구조 설계' },
-                  { text: '임베딩은 사내 서버에서, 답변 모델은 글을 보관하지 않는 경로로만 호출' },
-                ]}
-                achievements={[
-                  { text: '검색 시간 p95 5.61초 → 1.31초 단축', highlight: true },
-                  { text: '시험 질문 71개에서 지어낸 링크 0건' },
-                  { text: '전사 공개 및 사규까지 범위 확대' },
-                ]}
-                techStack="pgvector, bge-m3, FastAPI, React, Airflow"
-              />
-
-              <ProjectCard
-                num={2}
-                title="선박 위치 데이터 레이크"
-                period="2026.12 ~ 현재"
-                role="조사·설계부터 자동화·검증까지"
-                contribution="100%"
-                overview="10년치 선박 위치 원본을 Iceberg 테이블로 바꿔 SQL로 바로 조회하는 데이터 레이크 구축"
-                tasks={[
-                  { text: '다섯 가지 방식을 비교해 S3·Iceberg·Athena 구조 선택' },
-                  { text: '원본을 21개 구간으로 나눠 약 20분에 변환' },
-                  { text: '매일 최근 14일을 다시 합치는 자동 갱신과 실패 알림 구축' },
-                  { text: 'CloudFormation으로 자원 12개를 코드로 관리' },
-                ]}
-                achievements={[
-                  { text: '저장 용량 613GB → 16.6GB 절감', highlight: true },
-                  { text: '2.6억 행을 SQL로 조회' },
-                  { text: '원본과 대조해 14일 행 수와 3일 치 값 일치 확인' },
-                ]}
-                techStack="S3, Iceberg, Athena, CloudFormation, DuckDB"
-              />
-
-              <ProjectCard
-                num={3}
-                title="공선 현황 대시보드"
-                period="2026.12 ~ 현재"
-                role="기획부터 화면·검증까지"
-                contribution="100%"
-                overview="앞으로 4주 안에 싣는 곳에 도착할 공선을 세계 지도로 보여 주는 대시보드 개발"
-                tasks={[
-                  { text: 'Canvas 기반 세계 지도와 최근 1년 평균 비교 화면 구현' },
-                  { text: '날짜를 되돌려 지난 1년을 재생하는 기능 구현' },
-                  { text: '데이터 갱신 파이프라인과 화면 계산 테스트 81개 작성' },
-                ]}
-                achievements={[
-                  { text: '화면 숫자 9,438개가 원본과 모두 일치', highlight: true },
-                  { text: '명령 하나로 약 20초 만에 데이터 갱신' },
-                  { text: '사내 서버에서 운영 중' },
-                ]}
-                techStack="JavaScript, Canvas, Plotly, Athena, Python"
-              />
-            </div>
-          </li>
-
-          <li className="relative">
-            <span className="absolute -left-[calc(2rem+5px)] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
+            <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
             <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2024.10 ~ 2026.06</p>
             <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">이에이엔테크놀로지</h3>
             <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Scientist</p>
 
             <div className="mt-6 space-y-5">
               <ProjectCard
-                num={4}
+                num={1}
                 title="DQN 기반 HVAC 자동 제어 시스템"
                 period="2025.12 ~ 2026.06"
                 role="강화학습 시스템 설계 및 운영 자동화"
@@ -458,7 +386,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={5}
+                num={2}
                 title="건물 에너지 사용량 예측 서비스"
                 period="2025.01 ~ 2025.07"
                 role="예측 모델 설계 및 MLOps 구축"
@@ -483,7 +411,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={6}
+                num={3}
                 title="건물 재실 예측 서비스"
                 period="2024.11 ~ 2025.04"
                 role="ML 모델 설계 및 API 개발"
@@ -507,7 +435,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={7}
+                num={4}
                 title="건물 에너지·IAQ 이상 탐지 서비스"
                 period="2025.02 ~ 2025.03"
                 role="이상 탐지 알고리즘 및 API 개발"
@@ -530,7 +458,7 @@ function CareerHistory() {
               />
 
               <ProjectCard
-                num={8}
+                num={5}
                 title="LLM 기반 건물 에너지 분석 챗봇"
                 period="2025.07 ~ 2025.10"
                 role="SQL Agent 아키텍처 및 API 개발"
@@ -556,7 +484,79 @@ function CareerHistory() {
           </li>
 
           <li className="relative">
-            <span className="absolute -left-[calc(2rem+5px)] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
+            <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
+            <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2026.11 ~ 현재</p>
+            <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">팬오션</h3>
+            <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Scientist</p>
+
+            <div className="mt-6 space-y-5">
+              <ProjectCard
+                num={6}
+                title="사내 자료 찾기 RAG 챗봇"
+                period="2026.11 ~ 현재"
+                role="기획·설계부터 서버 운영까지"
+                contribution="100%"
+                overview="사내 게시판과 사규의 글·첨부를 찾아 출처와 함께 답하는 챗봇 개발 및 운영"
+                tasks={[
+                  { text: 'API 없는 그룹웨어의 글 2,787건과 첨부 4,383개 수집, Airflow로 매주 갱신' },
+                  { text: 'pgvector 의미 검색과 pg_trgm 단어 검색을 RRF로 합친 하이브리드 검색 구현' },
+                  { text: '도구 5개를 쓰는 에이전트 루프를 프레임워크 없이 직접 구현' },
+                  { text: '서버가 확인한 출처 링크만 답변에 붙이는 구조 설계' },
+                  { text: '임베딩은 사내 서버에서, 답변 모델은 글을 보관하지 않는 경로로만 호출' },
+                ]}
+                achievements={[
+                  { text: '검색 시간 p95 5.61초 → 1.31초 단축', highlight: true },
+                  { text: '시험 질문 71개에서 지어낸 링크 0건' },
+                  { text: '전사 공개 및 사규까지 범위 확대' },
+                ]}
+                techStack="pgvector, bge-m3, FastAPI, React, Airflow"
+              />
+
+              <ProjectCard
+                num={7}
+                title="선박 위치 데이터 레이크"
+                period="2026.12 ~ 현재"
+                role="조사·설계부터 자동화·검증까지"
+                contribution="100%"
+                overview="10년치 선박 위치 원본을 Iceberg 테이블로 바꿔 SQL로 바로 조회하는 데이터 레이크 구축"
+                tasks={[
+                  { text: '다섯 가지 방식을 비교해 S3·Iceberg·Athena 구조 선택' },
+                  { text: '원본을 21개 구간으로 나눠 약 20분에 변환' },
+                  { text: '매일 최근 14일을 다시 합치는 자동 갱신과 실패 알림 구축' },
+                  { text: 'CloudFormation으로 자원 12개를 코드로 관리' },
+                ]}
+                achievements={[
+                  { text: '저장 용량 613GB → 16.6GB 절감', highlight: true },
+                  { text: '2.6억 행을 SQL로 조회' },
+                  { text: '원본과 대조해 14일 행 수와 3일 치 값 일치 확인' },
+                ]}
+                techStack="S3, Iceberg, Athena, CloudFormation, DuckDB"
+              />
+
+              <ProjectCard
+                num={8}
+                title="공선 현황 대시보드"
+                period="2026.12 ~ 현재"
+                role="기획부터 화면·검증까지"
+                contribution="100%"
+                overview="앞으로 4주 안에 싣는 곳에 도착할 공선을 세계 지도로 보여 주는 대시보드 개발"
+                tasks={[
+                  { text: 'Canvas 기반 세계 지도와 최근 1년 평균 비교 화면 구현' },
+                  { text: '날짜를 되돌려 지난 1년을 재생하는 기능 구현' },
+                  { text: '데이터 갱신 파이프라인과 화면 계산 테스트 81개 작성' },
+                ]}
+                achievements={[
+                  { text: '화면 숫자 9,438개가 원본과 모두 일치', highlight: true },
+                  { text: '명령 하나로 약 20초 만에 데이터 갱신' },
+                  { text: '사내 서버에서 운영 중' },
+                ]}
+                techStack="JavaScript, Canvas, Plotly, Athena, Python"
+              />
+            </div>
+          </li>
+
+          <li className="relative">
+            <span className="absolute -left-[2.3125rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent-500 ring-4 ring-white dark:ring-slate-950" />
             <p className="font-mono text-xs font-medium text-accent-600 dark:text-accent-400">2023.05 ~ 2024.06</p>
             <h3 className="mt-1 text-lg font-bold text-slate-900 dark:text-slate-100">라임솔루션</h3>
             <p className="text-sm font-medium text-slate-500 dark:text-slate-400">Data Analyst</p>
