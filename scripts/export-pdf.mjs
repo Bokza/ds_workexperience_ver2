@@ -21,8 +21,10 @@ await page.emulateMediaType("print");
 await page.pdf({
   path: OUTPUT,
   format: "A4",
+  // 프로젝트 카드가 쪽 사이에서 잘리지 않고 5쪽에 들어가는 크기
+  scale: 0.82,
   printBackground: true,
-  margin: { top: "0mm", bottom: "0mm", left: "0mm", right: "0mm" },
+  margin: { top: "12mm", bottom: "12mm", left: "12mm", right: "12mm" },
 });
 
 await browser.close();

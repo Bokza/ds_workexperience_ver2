@@ -290,7 +290,7 @@ function ProjectCard({
   techStack: string
 }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-slate-950">
+    <div className="rounded-2xl border border-slate-200 bg-white p-6 print:break-inside-avoid sm:p-8 dark:border-slate-800 dark:bg-slate-950">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h4 className="text-lg font-bold text-slate-900 dark:text-slate-100">
           <span className="mr-1 font-mono text-accent-600 dark:text-accent-400">{num}.</span>

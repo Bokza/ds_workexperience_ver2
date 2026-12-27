@@ -40,11 +40,7 @@ body {
 @media print {
   @page {
     size: A4;
-    margin: 5mm 0 0;
-  }
-
-  @page :first {
-    margin: 0;
+    margin: 12mm;
   }
 
   html {
@@ -55,5 +51,41 @@ body {
     background: white;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+  }
+
+  /* 구역 사이를 좁히고, 제목이나 회사 이름이 쪽 맨 아래에 홀로 남지 않게 한다 */
+  section {
+    padding-block: 1.5rem;
+  }
+
+  section > div > div:first-child:not(:last-child) {
+    margin-bottom: 1.25rem;
+  }
+
+  section > div > div:first-child,
+  #work-experience ol > li > p,
+  h3,
+  h4,
+  h5 {
+    break-after: avoid;
+  }
+
+  li li,
+  p {
+    break-inside: avoid;
+  }
+
+  /* 주요 업무 칸을 넓혀 줄이 덜 꺾이게 하고, 카드 안 여백을 줄인다 */
+  #work-experience .rounded-2xl {
+    padding: 1.25rem 1.5rem;
+  }
+
+  #work-experience .rounded-2xl > .grid {
+    grid-template-columns: 3fr 2fr;
+    margin-top: 1rem;
+  }
+
+  #work-experience .space-y-5 {
+    margin-top: 1rem;
   }
 }
