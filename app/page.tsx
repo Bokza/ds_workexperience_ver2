@@ -583,17 +583,17 @@ function CareerHistory() {
                 period="2023.07 ~ 2024.01"
                 role="데이터 분석 및 예측 API 개발"
                 contribution="40%"
-                overview="강우량 및 저수지 수위 데이터를 기반으로 12시간 이후 수위를 예측하여 주민 안전 확보 및 수문 조작 의사결정을 지원하는 ML 서비스 개발"
+                overview="12시간 뒤 저수지 수위를 예측해 주민 대피와 수문 조작 판단을 돕는 공공 서비스 개발"
                 tasks={[
-                  { text: '강우량·수위 데이터 기반 EDA 및 상관관계 분석 수행' },
-                  { text: '강우-수위 간 1~2시간 Lag 패턴 도출' },
-                  { text: 'Lag 기반 시계열 피처 엔지니어링 수행' },
-                  { text: 'Hampel Filter 및 선형 보간 기반 전처리 파이프라인 구축' },
-                  { text: 'AutoML + DLinear 기반 듀얼 모델 예측 구조 설계' },
+                  { text: '상관 분석으로 강우와 수위 사이 1~2시간 지연 발견' },
+                  { text: '지연을 반영한 시계열 Lag 피처 설계' },
+                  { text: 'Hampel Filter와 선형 보간 기반 전처리 파이프라인 구축' },
+                  { text: 'AutoML과 DLinear 두 모델로 예측 구조 설계' },
                   { text: 'FastAPI 기반 실시간 예측 API 개발' },
+                  { text: 'JavaScript로 대시보드 화면 일부 개발' },
                 ]}
                 achievements={[
-                  { text: '12시간 선행 수위 예측 달성', highlight: true },
+                  { text: '12시간 앞선 수위 예측', highlight: true },
                   { text: '주민 대피 가능 시간 확보에 기여' },
                   { text: '수문 조작 의사결정 자동화 기반 마련' },
                 ]}
