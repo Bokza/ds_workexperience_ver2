@@ -413,7 +413,7 @@ function CareerHistory() {
                   { text: '재실 밀집도 지표 설계 및 시각화' },
                 ]}
                 achievements={[
-                  { text: '9개 건물 프로덕션 배포 및 운영' },
+                  { text: '10개 건물 프로덕션 배포 및 운영' },
                   { text: 'HVAC·조명 자동제어 연계를 통한 비재실 구간 에너지 낭비 감소', highlight: true },
                   { text: '실시간 추론 API 안정화 및 False Positive 최소화' },
                 ]}
@@ -426,21 +426,21 @@ function CareerHistory() {
                 period="2025.02 ~ 2025.03"
                 role="이상 탐지 알고리즘 및 API 개발"
                 contribution="70%"
-                overview="에너지 및 IAQ 센서 데이터를 실시간 분석하여 장비 이상·통신 오류·비정상 패턴을 탐지하는 시스템 개발"
+                overview="에너지 및 IAQ 센서 데이터를 정기적으로 분석하여 장비 이상·통신 오류·비정상 패턴을 탐지하는 시스템 개발"
                 tasks={[
                   { text: 'Hampel·IQR 기반 에너지 이상 탐지 앙상블 설계' },
                   { text: 'Sequence Detector 기반 센서 정지 탐지 로직 구현' },
                   { text: 'Negative Diff 기반 데이터 오류 탐지 로직 구현' },
                   { text: '센서 유형 및 패턴 기반 동적 임계치 자동 조정 로직 설계' },
                   { text: '7단계 전처리 파이프라인 구축' },
-                  { text: 'BentoML 기반 추론 API 개발 및 Airflow 스케줄링 연동' },
+                  { text: 'BentoML 기반 추론 API 개발' },
                 ]}
                 achievements={[
                   { text: 'Hampel·IQR 동시 탐지 조건 적용으로 오탐지 30~40% 감소', highlight: true },
                   { text: '센서 8,896개 감시 환경 구축' },
                   { text: '장비 고장 조기 탐지 체계 운영' },
                 ]}
-                techStack="Hampel filter, Pandas, SciPy, BentoML, Airflow"
+                techStack="Hampel filter, Pandas, SciPy, BentoML"
               />
 
               <ProjectCard
