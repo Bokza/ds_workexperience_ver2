@@ -170,7 +170,7 @@ function Header() {
 
 function Hero() {
   const contactLinks = [
-    { label: '포트폴리오', href: 'https://ds-portfolio-white.vercel.app/' },
+    { label: '포트폴리오', href: 'https://ds-portfolio-v2.vercel.app/' },
     { label: '이력서', href: 'https://ds-resume-ver2.vercel.app/' },
   ]
 
