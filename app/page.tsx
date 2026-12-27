@@ -188,7 +188,6 @@ function Hero() {
           </p>
 
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-500 dark:text-slate-400">
-            <span>총 경력 3년</span>
             <span>현 직장 팬오션</span>
             <span>서울 관악구</span>
             <span>010-6426-9707</span>
