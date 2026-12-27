@@ -452,18 +452,19 @@ function CareerHistory() {
                 tasks={[
                   { text: '사용량 예측 모델과 낭비량 예측 모델 분리 설계' },
                   { text: '권장 사용량 지표 정의 및 산출 로직 설계' },
-                  { text: 'XGBoost 기반 건물별 사용량 예측 모델 구축' },
-                  { text: '시간·월 Sin/Cos 주기 인코딩 및 캘린더 기반 피처 엔지니어링 수행' },
-                  { text: 'Optuna 기반 하이퍼파라미터 최적화 파이프라인 구축' },
-                  { text: 'MLflow 기반 건물별 최적 파라미터 저장·재사용 구조 설계' },
-                  { text: 'BentoML 기반 실시간 추론 API 개발 및 배포' },
+                  { text: '딥러닝 모델 SegRNN을 1차 배포한 뒤 정확도와 재학습 비용을 따져 건물별 XGBoost로 전환' },
+                  { text: '시간·월 Sin/Cos 주기 인코딩과 요일·공휴일 피처 설계' },
+                  { text: 'Optuna와 시계열 교차검증으로 건물별 하이퍼파라미터 자동 튜닝' },
+                  { text: 'MLflow에 저장한 건물별 최적 설정으로 매일 재학습하는 구조 설계' },
+                  { text: 'BentoML 기반 학습·예측·튜닝 API 개발' },
                 ]}
                 achievements={[
                   { text: '에너지 사용량 예측 모델 R² 0.93 달성', highlight: true },
                   { text: '낭비량 예측 모델 MAPE 8.9% 달성', highlight: true },
                   { text: '11개 건물 프로덕션 운영 적용' },
+                  { text: '15분 단위로 하루 96구간 예측' },
                 ]}
-                techStack="XGBoost, BentoML, MLflow, Grafana"
+                techStack="XGBoost, Optuna, BentoML, MLflow, Grafana"
               />
 
               <ProjectCard
