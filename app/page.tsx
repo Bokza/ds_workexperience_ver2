@@ -474,19 +474,18 @@ function CareerHistory() {
                 contribution="70%"
                 overview="건물 에너지 데이터를 기반으로 재실 여부 및 재실 밀도를 추론하여 HVAC·조명 자동제어에 활용한 ML 서비스 개발"
                 tasks={[
-                  { text: '전열(HMM)·전등(KMeans) 기반 이원화 재실 추론 알고리즘 설계' },
+                  { text: '전열은 HMM, 전등은 KMeans + 대기전력 기준값으로 나눈 재실 추론 알고리즘 설계' },
                   { text: 'Gaussian Smoothing 기반 재실 패턴 안정화 로직 구현' },
                   { text: '이상치 제거, 공휴일 제외, 대기전력 감지를 포함한 전처리 파이프라인 구축' },
-                  { text: '30일 기준선 기반 재실 판정 로직 설계' },
-                  { text: 'BentoML 기반 실시간 추론 API 개발' },
-                  { text: 'Backfill 검증 및 운영 안정화 체계 구축' },
+                  { text: '최근 2주 새벽 3시 전력의 99분위수로 대기전력 기준 자동 계산' },
+                  { text: 'BentoML 기반 실시간 추론 API와 기간 단위 Backfill API 개발' },
                   { text: 'Grafana·Prometheus 기반 실시간 모니터링 환경 구축' },
-                  { text: '재실 밀집도 지표 설계 및 시각화' },
+                  { text: '재실 강도를 0~100으로 나타내는 밀집도 지표 설계' },
                 ]}
                 achievements={[
                   { text: '10개 건물 프로덕션 배포 및 운영' },
-                  { text: 'HVAC·조명 자동제어 연계를 통한 비재실 구간 에너지 낭비 감소', highlight: true },
-                  { text: '실시간 추론 API 안정화 및 False Positive 최소화' },
+                  { text: 'HVAC·조명 자동제어에 연결해 비재실 구간 에너지 낭비 감소', highlight: true },
+                  { text: '15분마다 재실 판단, API 응답 3~5초' },
                 ]}
                 techStack="HMM, KMeans, BentoML, Grafana"
               />
