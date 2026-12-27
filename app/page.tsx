@@ -226,12 +226,12 @@ function Hero() {
 
 function TechSummary() {
   const items = [
-    'Python 기반 ML/AI 서비스 개발 및 운영 경험',
-    '시계열 예측, 이상 탐지, 강화학습, LLM Agent 프로젝트 수행',
+    'RAG 챗봇과 LLM Agent 설계·개발 및 운영 경험',
+    '시계열 예측, 이상 탐지, 강화학습 모델 개발 및 운영 경험',
     'BentoML, Airflow, MLflow 기반 MLOps 및 운영 자동화 구축 경험',
     '실시간 추론 API 및 모니터링 환경 구축 경험',
-    '건물 에너지/HVAC 도메인 AI 서비스 프로덕션 운영 경험',
-    'EC2, ECS, DynamoDB 등 AWS 기반 서비스 구축 및 운영 경험',
+    '건물 에너지, 해운, 저수지 등 여러 도메인의 서비스 개발 경험',
+    'AWS 기반 데이터 레이크 구축 및 ML 서비스 운영 경험',
   ]
 
   return (
