@@ -445,7 +445,7 @@ function CareerHistory() {
             <div className="mt-6 space-y-5">
               <ProjectCard
                 num={4}
-                title="건물 에너지 사용량 예측 서비스 (Energy Prediction Service)"
+                title="건물 에너지 사용량 예측 서비스"
                 period="2025.01 ~ 2025.07"
                 role="예측 모델 설계 및 MLOps 구축"
                 contribution="70%"
@@ -470,7 +470,7 @@ function CareerHistory() {
 
               <ProjectCard
                 num={5}
-                title="건물 재실 예측 서비스 (Occupancy Assumption Service)"
+                title="건물 재실 예측 서비스"
                 period="2024.11 ~ 2025.04"
                 role="ML 모델 설계 및 API 개발"
                 contribution="70%"
@@ -494,7 +494,7 @@ function CareerHistory() {
 
               <ProjectCard
                 num={6}
-                title="건물 에너지·IAQ 이상 탐지 서비스 (Anomaly Detection Service)"
+                title="건물 에너지·IAQ 이상 탐지 서비스"
                 period="2025.02 ~ 2025.03"
                 role="이상 탐지 알고리즘 및 API 개발"
                 contribution="70%"
@@ -517,7 +517,7 @@ function CareerHistory() {
 
               <ProjectCard
                 num={7}
-                title="DQN 기반 HVAC 자동 제어 시스템 (DQN-based HVAC Control)"
+                title="DQN 기반 HVAC 자동 제어 시스템"
                 period="2025.12 ~ 2026.06"
                 role="강화학습 시스템 설계 및 운영 자동화"
                 contribution="100%"
@@ -547,7 +547,7 @@ function CareerHistory() {
 
               <ProjectCard
                 num={8}
-                title="LLM 기반 건물 에너지 분석 챗봇 (Solution Summary Agent)"
+                title="LLM 기반 건물 에너지 분석 챗봇"
                 period="2025.07 ~ 2025.10"
                 role="SQL Agent 아키텍처 및 API 개발"
                 contribution="40%"
@@ -580,7 +580,7 @@ function CareerHistory() {
             <div className="mt-6 space-y-5">
               <ProjectCard
                 num={9}
-                title="저수지 수위 예측 서비스 (Reservoir Level Prediction Service)"
+                title="저수지 수위 예측 서비스"
                 period="2023.07 ~ 2024.01"
                 role="데이터 분석 및 예측 API 개발"
                 contribution="40%"
