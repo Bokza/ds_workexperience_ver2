@@ -379,10 +379,11 @@ function CareerHistory() {
                 contribution="100%"
                 overview="사내 게시판과 사규의 글·첨부를 찾아 출처와 함께 답하는 챗봇 개발 및 운영"
                 tasks={[
-                  { text: 'API 없는 그룹웨어의 글·첨부 수집 파이프라인 구축, Airflow로 매주 갱신' },
+                  { text: 'API 없는 그룹웨어의 글 2,787건과 첨부 4,383개 수집, Airflow로 매주 갱신' },
                   { text: 'pgvector 의미 검색과 pg_trgm 단어 검색을 RRF로 합친 하이브리드 검색 구현' },
                   { text: '도구 5개를 쓰는 에이전트 루프를 프레임워크 없이 직접 구현' },
                   { text: '서버가 확인한 출처 링크만 답변에 붙이는 구조 설계' },
+                  { text: '임베딩은 사내 서버에서 처리해 글이 회사 밖에 남지 않게 설계' },
                 ]}
                 achievements={[
                   { text: '검색 시간 p95 5.61초 → 1.31초 단축', highlight: true },
