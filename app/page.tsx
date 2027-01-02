@@ -559,7 +559,7 @@ function CareerHistory() {
                 contribution="100%"
                 overview="10년치 선박 위치 원본을 Iceberg 테이블로 바꿔 SQL로 바로 조회하는 데이터 레이크 구축"
                 tasks={[
-                  { text: '다섯 가지 방식을 비교해 S3·Iceberg·Athena 구조 선택' },
+                  { text: '5가지 방식을 비교해 S3·Iceberg·Athena 구조 선택' },
                   { text: '원본을 21개 구간으로 나눠 약 20분에 변환' },
                   { text: '매일 최근 14일을 다시 합치는 자동 갱신과 실패 알림 구축' },
                   { text: 'CloudFormation으로 자원 12개를 코드로 관리' },
