@@ -578,15 +578,16 @@ function CareerHistory() {
                 period="2026.12 ~ 현재"
                 role="기획부터 화면·검증까지"
                 contribution="100%"
-                overview="앞으로 4주 안에 싣는 곳에 도착할 공선을 세계 지도로 보여 주는 대시보드 개발"
+                overview="앞으로 6주 안에 싣는 곳에 도착할 공선을 세계 지도로 보여 주는 대시보드 개발"
                 tasks={[
-                  { text: 'Canvas 기반 세계 지도와 최근 1년 평균 비교 화면 구현' },
+                  { text: 'Canvas 기반 세계 지도와 직전 3개월 평균 비교 화면 구현' },
+                  { text: '태풍과 바다 날씨를 겹쳐 보는 기능 구현' },
                   { text: '날짜를 되돌려 지난 1년을 재생하는 기능 구현' },
-                  { text: '데이터 갱신 파이프라인과 화면 계산 테스트 81개 작성' },
+                  { text: '데이터 갱신 파이프라인과 화면 계산 테스트 156개 작성' },
                 ]}
                 achievements={[
-                  { text: '화면 숫자 9,438개가 원본과 모두 일치', highlight: true },
-                  { text: '명령 하나로 약 20초 만에 데이터 갱신' },
+                  { text: '화면 숫자 10,890개가 원본과 모두 일치', highlight: true },
+                  { text: '명령 하나로 1분 남짓이면 데이터 갱신' },
                   { text: '사내 서버에서 운영 중' },
                 ]}
                 techStack="JavaScript, Canvas, Plotly, Athena, Python"
